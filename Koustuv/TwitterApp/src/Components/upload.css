@@ -1,0 +1,77 @@
+/* formStyles.css */
+.flex {
+    display: flex;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.h-screen {
+    height: 100vh;
+}
+
+.mt-12 {
+    margin-top: 3rem;
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+    backdrop-filter: blur(10px); /* Blur effect */
+    border-radius: 15px; /* Rounded corners */
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow */
+}
+
+.form-title {
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    margin-bottom: 1rem;
+    color: #374151; /* Slightly darker color */
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #4B5563; /* Gray color */
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #D1D5DB; /* Light gray border */
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.form-input:focus {
+    border-color: #3B82F6; /* Blue border on focus */
+    outline: none;
+}
+
+.form-button {
+    width: 100%;
+    padding: 0.75rem;
+    background: linear-gradient(90deg, #3B82F6, #60A5FA); /* Gradient background */
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.form-button:hover {
+    background: linear-gradient(90deg, #2563EB, #3B82F6); /* Darker gradient on hover */
+}

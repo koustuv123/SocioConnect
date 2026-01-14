@@ -1,0 +1,24 @@
+/* singlecard.css */
+.outerbox {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .feed__header {
+    margin-bottom: 20px;
+  }
+
+  
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  
+  .singlecard {
+   
+    padding: 5px; /* Padding inside each card */
+    background-color: #f9f9f9; /* Background color for each card */
+  }
+  
